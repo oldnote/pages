@@ -1,5 +1,5 @@
-// Oncel service worker, build 2026-12-21T14:52:44.785Z
-const CACHE = 'oncel-2026-12-21T14:52:44.785Z';
+// Oncel service worker, build 2026-12-22T08:41:56.773Z
+const CACHE = 'oncel-2026-12-22T08:41:56.773Z';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
